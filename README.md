@@ -11,7 +11,8 @@
 5.代码逻辑正确，但是建议加上注释
 
 
-HW3 Comments from Yali 
+
+HW3 Comments from Yali
 
 Total: 46/50
 
@@ -23,8 +24,9 @@ in .pdf file is not right. (-3p)
 
 
 
+HW4 from lijh（30/30）
 
+1.代码逻辑正确，思路清晰（10p）
 
-
-
+2.代码逻辑正确，思路清晰（20p）
 
